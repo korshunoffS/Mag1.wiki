@@ -44,5 +44,5 @@
 
 ![](https://sun9-84.userapi.com/impg/wwzpkXUnM-8n3vVeAbI692JxN99jzIhpqIQeyg/6wTlHhglLQs.jpg?size=1912x1147&quality=96&sign=a5cc291feef61e3a0a88e32f4a64cd38&type=album)
 
-Подготовлен [отчет](https://github.com/Qoer/wheser/wiki/Weather-team) о выполнении работы в программе Cico Packet Tracer
+Подготовлен [отчет](https://github.com/Qoer/wheser/wiki/Weather-team) о выполнении работы в программе Cico Packet Tracer<br>
 Ответ на экзаменационный билет доступен по ссылке: [билет №15](https://github.com/stankin/inet-2022/wiki/exam15) ([diff](https://github.com/stankin/inet-2022/wiki/exam15/_compare/a94d7a9eefdc1d4397b3629de64eefbf820a7c1a))
